@@ -1,0 +1,164 @@
+{
+  "timestamp": "2025-10-14T19:17:41.706178+00:00Z",
+  "vectors": 50000,
+  "elapsed_seconds": 14.751838154,
+  "throughput_vps": 3389.408118366752,
+  "system_before": {
+    "timestamp": "2025-10-14T19:17:24.779300+00:00Z",
+    "cpu_percent": 1.0,
+    "cpu_count": 20,
+    "load_avg": [
+      0.75537109375,
+      1.021484375,
+      1.16748046875
+    ],
+    "memory": {
+      "total": 100538368000,
+      "available": 93380968448,
+      "percent": 7.1,
+      "used": 7157399552,
+      "free": 84443041792,
+      "active": 7915495424,
+      "inactive": 6774145024,
+      "buffers": 1020977152,
+      "cached": 9204051968,
+      "shared": 284889088,
+      "slab": 782303232
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 2621440,
+      "free": 2048389120,
+      "percent": 0.1,
+      "sin": 72507207680,
+      "sout": 160745521152
+    },
+    "process": {
+      "pid": 184439,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 529612800,
+        "vms": 4721926144,
+        "shared": 86740992,
+        "text": 4096,
+        "lib": 0,
+        "data": 2415648768,
+        "dirty": 0
+      }
+    },
+    "container": {
+      "container_name": "bench-mongodb",
+      "container_id": "093dd62534c9",
+      "status": "running",
+      "cpu": {
+        "percent": 1.42,
+        "online_cpus": 20,
+        "throttling_data": {
+          "periods": 32877,
+          "throttled_periods": 24,
+          "throttled_time": 5135370000
+        }
+      },
+      "memory": {
+        "usage_bytes": 862818304,
+        "limit_bytes": 1073741824,
+        "usage_mb": 822.85,
+        "limit_mb": 1024.0,
+        "percent": 80.36,
+        "stats": {
+          "active_anon": 742182912,
+          "active_file": 69632,
+          "anon": 742309888,
+          "anon_thp": 0,
+          "file": 107237376,
+          "file_dirty": 61440,
+          "file_mapped": 32768,
+          "file_writeback": 0,
+          "inactive_anon": 0,
+          "inactive_file": 107171840,
+          "kernel_stack": 4423680,
+          "pgactivate": 0,
+          "pgdeactivate": 0,
+          "pgfault": 518723,
+          "pglazyfree": 0,
+          "pglazyfreed": 0,
+          "pgmajfault": 1,
+          "pgrefill": 0,
+          "pgscan": 0,
+          "pgsteal": 0,
+          "shmem": 0,
+          "slab": 4736696,
+          "slab_reclaimable": 985272,
+          "slab_unreclaimable": 3751424,
+          "sock": 0,
+          "thp_collapse_alloc": 0,
+          "thp_fault_alloc": 0,
+          "unevictable": 4096,
+          "workingset_activate": 0,
+          "workingset_nodereclaim": 0,
+          "workingset_refault": 0
+        }
+      },
+      "network": {
+        "rx_bytes": 33712,
+        "tx_bytes": 18458,
+        "rx_mb": 0.03,
+        "tx_mb": 0.02
+      },
+      "blkio": {
+        "read_bytes": 172032,
+        "write_bytes": 194121728,
+        "read_mb": 0.16,
+        "write_mb": 185.13
+      },
+      "pids": {
+        "current": 270,
+        "limit": 114795
+      }
+    }
+  },
+  "system_after": {
+    "timestamp": "2025-10-14T19:17:41.503562+00:00Z",
+    "cpu_percent": 2.5,
+    "cpu_count": 20,
+    "load_avg": [
+      0.736328125,
+      1.00341796875,
+      1.1591796875
+    ],
+    "memory": {
+      "total": 100538368000,
+      "available": 94241980416,
+      "percent": 6.3,
+      "used": 6296387584,
+      "free": 85372755968,
+      "active": 7172284416,
+      "inactive": 6705336320,
+      "buffers": 1021480960,
+      "cached": 9134817280,
+      "shared": 284889088,
+      "slab": 782581760
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 2351104,
+      "free": 2048659456,
+      "percent": 0.1,
+      "sin": 73251893248,
+      "sout": 162182303744
+    },
+    "process": {
+      "pid": 184439,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 530112512,
+        "vms": 4722065408,
+        "shared": 86740992,
+        "text": 4096,
+        "lib": 0,
+        "data": 2416308224,
+        "dirty": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "20251015_180957",
+  "datetime": "2025-10-15T18:17:12.552582+00:00Z",
+  "dimension": 1536,
+  "total_vectors": 10000,
+  "total_queries": 100,
+  "engines": [
+    "pgvector",
+    "mongodb",
+    "opensearch",
+    "qdrant"
+  ],
+  "concurrency_levels": [
+    1,
+    8,
+    32,
+    64
+  ],
+  "k_values": [
+    10,
+    50
+  ],
+  "num_candidates": [],
+  "filters": {},
+  "max_queries_limit": null
+}

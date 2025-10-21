@@ -1,0 +1,244 @@
+{
+  "timestamp": "2025-10-15T17:15:43.391491+00:00Z",
+  "vectors": 50000,
+  "elapsed_seconds": 16.771841629,
+  "throughput_vps": 2981.1872247556626,
+  "system_before": {
+    "timestamp": "2025-10-15T17:15:23.770931+00:00Z",
+    "cpu_percent": 14.4,
+    "cpu_count": 20,
+    "load_avg": [
+      1.68310546875,
+      1.310546875,
+      1.427734375
+    ],
+    "memory": {
+      "total": 100538363904,
+      "available": 89892306944,
+      "percent": 10.6,
+      "used": 10646056960,
+      "free": 82025734144,
+      "active": 10748166144,
+      "inactive": 6320574464,
+      "buffers": 963567616,
+      "cached": 8199880704,
+      "shared": 294719488,
+      "slab": 717451264
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 0,
+      "free": 2051010560,
+      "percent": 0.0,
+      "sin": 41611243520,
+      "sout": 86944841728
+    },
+    "process": {
+      "pid": 162546,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 533389312,
+        "vms": 5328007168,
+        "shared": 85999616,
+        "text": 4096,
+        "lib": 0,
+        "data": 2421518336,
+        "dirty": 0
+      }
+    },
+    "container": {
+      "container_name": "bench-opensearch",
+      "container_id": "a4c720606d8a",
+      "status": "running",
+      "cpu": {
+        "percent": 0.38,
+        "online_cpus": 20,
+        "throttling_data": {
+          "periods": 1431,
+          "throttled_periods": 81,
+          "throttled_time": 21006064000
+        }
+      },
+      "memory": {
+        "usage_bytes": 2116964352,
+        "limit_bytes": 3221225472,
+        "usage_mb": 2018.89,
+        "limit_mb": 3072.0,
+        "percent": 65.72,
+        "stats": {
+          "active_anon": 2102284288,
+          "active_file": 0,
+          "anon": 2102284288,
+          "anon_thp": 0,
+          "file": 3301376,
+          "file_dirty": 28672,
+          "file_mapped": 413696,
+          "file_writeback": 0,
+          "inactive_anon": 0,
+          "inactive_file": 3301376,
+          "kernel_stack": 1966080,
+          "pgactivate": 0,
+          "pgdeactivate": 0,
+          "pgfault": 635417,
+          "pglazyfree": 0,
+          "pglazyfreed": 0,
+          "pgmajfault": 0,
+          "pgrefill": 0,
+          "pgscan": 0,
+          "pgsteal": 0,
+          "shmem": 0,
+          "slab": 4075976,
+          "slab_reclaimable": 1949080,
+          "slab_unreclaimable": 2126896,
+          "sock": 0,
+          "thp_collapse_alloc": 0,
+          "thp_fault_alloc": 0,
+          "unevictable": 0,
+          "workingset_activate": 0,
+          "workingset_nodereclaim": 0,
+          "workingset_refault": 0
+        }
+      },
+      "network": {
+        "rx_bytes": 18483,
+        "tx_bytes": 1926,
+        "rx_mb": 0.02,
+        "tx_mb": 0.0
+      },
+      "blkio": {
+        "read_bytes": 3006464,
+        "write_bytes": 6152192,
+        "read_mb": 2.87,
+        "write_mb": 5.87
+      },
+      "pids": {
+        "current": 120,
+        "limit": 114794
+      }
+    }
+  },
+  "system_after": {
+    "timestamp": "2025-10-15T17:15:42.099045+00:00Z",
+    "cpu_percent": 13.4,
+    "cpu_count": 20,
+    "load_avg": [
+      1.8330078125,
+      1.361328125,
+      1.44287109375
+    ],
+    "memory": {
+      "total": 100538363904,
+      "available": 87098667008,
+      "percent": 13.4,
+      "used": 13439696896,
+      "free": 78625820672,
+      "active": 10596401152,
+      "inactive": 9913593856,
+      "buffers": 964169728,
+      "cached": 8805937152,
+      "shared": 294785024,
+      "slab": 739241984
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 153931776,
+      "free": 1897078784,
+      "percent": 7.5,
+      "sin": 41613242368,
+      "sout": 87031676928
+    },
+    "process": {
+      "pid": 162546,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 540078080,
+        "vms": 5309075456,
+        "shared": 85999616,
+        "text": 4096,
+        "lib": 0,
+        "data": 2410934272,
+        "dirty": 0
+      }
+    },
+    "container": {
+      "container_name": "bench-opensearch",
+      "container_id": "a4c720606d8a",
+      "status": "running",
+      "cpu": {
+        "percent": 101.26,
+        "online_cpus": 20,
+        "throttling_data": {
+          "periods": 1610,
+          "throttled_periods": 115,
+          "throttled_time": 28779610000
+        }
+      },
+      "memory": {
+        "usage_bytes": 3189932032,
+        "limit_bytes": 3221225472,
+        "usage_mb": 3042.16,
+        "limit_mb": 3072.0,
+        "percent": 99.03,
+        "stats": {
+          "active_anon": 2254852096,
+          "active_file": 1429504,
+          "anon": 2254852096,
+          "anon_thp": 0,
+          "file": 895918080,
+          "file_dirty": 101531648,
+          "file_mapped": 4018176,
+          "file_writeback": 0,
+          "inactive_anon": 0,
+          "inactive_file": 894357504,
+          "kernel_stack": 2211840,
+          "pgactivate": 2,
+          "pgdeactivate": 0,
+          "pgfault": 736854,
+          "pglazyfree": 0,
+          "pglazyfreed": 0,
+          "pgmajfault": 6,
+          "pgrefill": 11,
+          "pgscan": 4416,
+          "pgsteal": 4301,
+          "shmem": 0,
+          "slab": 30968736,
+          "slab_reclaimable": 28618872,
+          "slab_unreclaimable": 2349864,
+          "sock": 0,
+          "thp_collapse_alloc": 0,
+          "thp_fault_alloc": 0,
+          "unevictable": 0,
+          "workingset_activate": 0,
+          "workingset_nodereclaim": 0,
+          "workingset_refault": 0
+        }
+      },
+      "network": {
+        "rx_bytes": 427138833,
+        "tx_bytes": 9325116,
+        "rx_mb": 407.35,
+        "tx_mb": 8.89
+      },
+      "blkio": {
+        "read_bytes": 4988928,
+        "write_bytes": 1572806656,
+        "read_mb": 4.76,
+        "write_mb": 1499.95
+      },
+      "pids": {
+        "current": 135,
+        "limit": 114794
+      }
+    }
+  },
+  "container_delta": {
+    "container_name": "bench-opensearch",
+    "cpu_percent_avg": 50.82,
+    "memory_delta_mb": 1023.2699999999998,
+    "memory_peak_mb": 3042.16,
+    "network_rx_delta_mb": 407.33000000000004,
+    "network_tx_delta_mb": 8.89,
+    "blkio_read_delta_mb": 1.8899999999999997,
+    "blkio_write_delta_mb": 1494.0800000000002
+  }
+}

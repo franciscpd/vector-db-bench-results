@@ -1,0 +1,244 @@
+{
+  "timestamp": "2025-10-15T13:32:43.037215+00:00Z",
+  "vectors": 50000,
+  "elapsed_seconds": 14.872190337,
+  "throughput_vps": 3361.979565014493,
+  "system_before": {
+    "timestamp": "2025-10-15T13:32:25.442454+00:00Z",
+    "cpu_percent": 1.5,
+    "cpu_count": 20,
+    "load_avg": [
+      0.8603515625,
+      1.1328125,
+      1.83154296875
+    ],
+    "memory": {
+      "total": 100538363904,
+      "available": 90426474496,
+      "percent": 10.1,
+      "used": 10111889408,
+      "free": 84449558528,
+      "active": 8483512320,
+      "inactive": 6411657216,
+      "buffers": 470151168,
+      "cached": 6744727552,
+      "shared": 256921600,
+      "slab": 647413760
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 1305112576,
+      "free": 745897984,
+      "percent": 63.6,
+      "sin": 7349624832,
+      "sout": 14877978624
+    },
+    "process": {
+      "pid": 45141,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 766251008,
+        "vms": 7094976512,
+        "shared": 86581248,
+        "text": 4096,
+        "lib": 0,
+        "data": 2610188288,
+        "dirty": 0
+      }
+    },
+    "container": {
+      "container_name": "bench-mongodb",
+      "container_id": "e49d3f5e465c",
+      "status": "running",
+      "cpu": {
+        "percent": 1.37,
+        "online_cpus": 20,
+        "throttling_data": {
+          "periods": 3952,
+          "throttled_periods": 322,
+          "throttled_time": 344404424000
+        }
+      },
+      "memory": {
+        "usage_bytes": 2113540096,
+        "limit_bytes": 2147483648,
+        "usage_mb": 2015.63,
+        "limit_mb": 2048.0,
+        "percent": 98.42,
+        "stats": {
+          "active_anon": 908484608,
+          "active_file": 25337856,
+          "anon": 2049564672,
+          "anon_thp": 0,
+          "file": 25325568,
+          "file_dirty": 61440,
+          "file_mapped": 16740352,
+          "file_writeback": 0,
+          "inactive_anon": 1161711616,
+          "inactive_file": 73728,
+          "kernel_stack": 4538368,
+          "pgactivate": 115634,
+          "pgdeactivate": 0,
+          "pgfault": 1667596,
+          "pglazyfree": 0,
+          "pglazyfreed": 0,
+          "pgmajfault": 97272,
+          "pgrefill": 59264,
+          "pgscan": 1369620,
+          "pgsteal": 980007,
+          "shmem": 0,
+          "slab": 5463240,
+          "slab_reclaimable": 1621024,
+          "slab_unreclaimable": 3842216,
+          "sock": 0,
+          "thp_collapse_alloc": 0,
+          "thp_fault_alloc": 0,
+          "unevictable": 4096,
+          "workingset_activate": 0,
+          "workingset_nodereclaim": 0,
+          "workingset_refault": 0
+        }
+      },
+      "network": {
+        "rx_bytes": 827860,
+        "tx_bytes": 99514,
+        "rx_mb": 0.79,
+        "tx_mb": 0.09
+      },
+      "blkio": {
+        "read_bytes": 5743108096,
+        "write_bytes": 3631767552,
+        "read_mb": 5477.05,
+        "write_mb": 3463.52
+      },
+      "pids": {
+        "current": 277,
+        "limit": 114794
+      }
+    }
+  },
+  "system_after": {
+    "timestamp": "2025-10-15T13:32:41.856041+00:00Z",
+    "cpu_percent": 10.4,
+    "cpu_count": 20,
+    "load_avg": [
+      0.6689453125,
+      1.07666015625,
+      1.80126953125
+    ],
+    "memory": {
+      "total": 100538363904,
+      "available": 91491766272,
+      "percent": 9.0,
+      "used": 9046597632,
+      "free": 84304986112,
+      "active": 8717025280,
+      "inactive": 6358151168,
+      "buffers": 472621056,
+      "cached": 7954894848,
+      "shared": 253779968,
+      "slab": 657649664
+    },
+    "swap": {
+      "total": 2051010560,
+      "used": 685281280,
+      "free": 1365729280,
+      "percent": 33.4,
+      "sin": 7647469568,
+      "sout": 15689797632
+    },
+    "process": {
+      "pid": 45141,
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 919392256,
+        "vms": 7233699840,
+        "shared": 86581248,
+        "text": 4096,
+        "lib": 0,
+        "data": 2771439616,
+        "dirty": 0
+      }
+    },
+    "container": {
+      "container_name": "bench-mongodb",
+      "container_id": "e49d3f5e465c",
+      "status": "running",
+      "cpu": {
+        "percent": 206.1,
+        "online_cpus": 20,
+        "throttling_data": {
+          "periods": 64,
+          "throttled_periods": 37,
+          "throttled_time": 17005139000
+        }
+      },
+      "memory": {
+        "usage_bytes": 2138472448,
+        "limit_bytes": 2147483648,
+        "usage_mb": 2039.41,
+        "limit_mb": 2048.0,
+        "percent": 99.58,
+        "stats": {
+          "active_anon": 1079910400,
+          "active_file": 120901632,
+          "anon": 1081020416,
+          "anon_thp": 0,
+          "file": 1031065600,
+          "file_dirty": 16384,
+          "file_mapped": 83546112,
+          "file_writeback": 0,
+          "inactive_anon": 0,
+          "inactive_file": 910168064,
+          "kernel_stack": 3768320,
+          "pgactivate": 8,
+          "pgdeactivate": 0,
+          "pgfault": 374206,
+          "pglazyfree": 0,
+          "pglazyfreed": 0,
+          "pgmajfault": 843,
+          "pgrefill": 25742,
+          "pgscan": 201952,
+          "pgsteal": 201928,
+          "shmem": 0,
+          "slab": 17358000,
+          "slab_reclaimable": 14107752,
+          "slab_unreclaimable": 3250248,
+          "sock": 0,
+          "thp_collapse_alloc": 0,
+          "thp_fault_alloc": 0,
+          "unevictable": 4096,
+          "workingset_activate": 0,
+          "workingset_nodereclaim": 0,
+          "workingset_refault": 0
+        }
+      },
+      "network": {
+        "rx_bytes": 225490674,
+        "tx_bytes": 132460,
+        "rx_mb": 215.04,
+        "tx_mb": 0.13
+      },
+      "blkio": {
+        "read_bytes": 2820333568,
+        "write_bytes": 393388032,
+        "read_mb": 2689.68,
+        "write_mb": 375.16
+      },
+      "pids": {
+        "current": 230,
+        "limit": 114794
+      }
+    }
+  },
+  "container_delta": {
+    "container_name": "bench-mongodb",
+    "cpu_percent_avg": 103.735,
+    "memory_delta_mb": 23.779999999999973,
+    "memory_peak_mb": 2039.41,
+    "network_rx_delta_mb": 214.25,
+    "network_tx_delta_mb": 0.04000000000000001,
+    "blkio_read_delta_mb": -2787.3700000000003,
+    "blkio_write_delta_mb": -3088.36
+  }
+}
